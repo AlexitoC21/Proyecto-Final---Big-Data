@@ -1,0 +1,20 @@
+BRAWL_RESULTADO={"tiempos": [1.116451545000018, 0.848507260999213, 0.7302002890000949], "firma": "7c2a4abbfe116adad55faacc5ef4828e55c67ca8478a73fc304ff39117d402ee", "filas": 1012131}
+
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/07 00:30:02 WARN Utils: Your hostname, alejandro-esponda-ThinkBook-15-G2-ITL, resolves to a loopback address: 127.0.1.1; using 192.168.0.17 instead (on interface wlp0s20f3)
+26/12/07 00:30:02 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+/home/alejandro-esponda/anaconda3/lib/python3.14/site-packages/pyspark/testing/utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+26/12/07 00:30:03 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+
+[Stage 0:>                                                          (0 + 1) / 1]
+
+                                                                                
+
+[Stage 1:>                                                          (0 + 4) / 4]
+
+                                                                                

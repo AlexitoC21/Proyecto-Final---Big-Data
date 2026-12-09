@@ -1,0 +1,46 @@
+BRAWL_RESULTADO={"tiempos": [4.274843352999596, 1.9967909420001888, 1.674510891999489], "firma": "48621ae7cb61788ef3f27e0477b7070ead9aa213a926a1dd60b87300c9627e49", "filas": 10121310}
+
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/07 00:31:41 WARN Utils: Your hostname, alejandro-esponda-ThinkBook-15-G2-ITL, resolves to a loopback address: 127.0.1.1; using 192.168.0.17 instead (on interface wlp0s20f3)
+26/12/07 00:31:41 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+/home/alejandro-esponda/anaconda3/lib/python3.14/site-packages/pyspark/testing/utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+26/12/07 00:31:42 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+
+[Stage 0:>                                                          (0 + 1) / 1]
+
+                                                                                
+
+[Stage 1:>                                                          (0 + 8) / 8]
+
+[Stage 1:=======>                                                   (1 + 7) / 8]
+
+[Stage 1:===================================================>       (7 + 1) / 8]
+
+                                                                                
+
+[Stage 10:>                                                         (0 + 8) / 8]
+
+[Stage 10:====================================>                     (5 + 3) / 8]
+
+                                                                                
+
+[Stage 19:>                                                         (0 + 8) / 8]
+
+[Stage 19:=======>                                                  (1 + 7) / 8]
+
+[Stage 19:====================================>                     (5 + 3) / 8]
+
+                                                                                
+
+[Stage 28:>                                                         (0 + 8) / 8]
+
+[Stage 28:=====================>                                    (3 + 5) / 8]
+
+[Stage 28:==================================================>       (7 + 1) / 8]
+
+                                                                                

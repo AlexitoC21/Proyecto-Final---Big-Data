@@ -1,0 +1,184 @@
+{
+  "archivo": "data/raw/brawl_stars_solo_showdown.jsonl",
+  "modo": "inferencia por ventanas de 3",
+  "max_gap_min": 15.0,
+  "registros": {
+    "registros": 1078262,
+    "validos": 1039020,
+    "invalidos": 39242,
+    "lineas_vacias": 0
+  },
+  "orden": {
+    "evaluados": 843453,
+    "no_evaluados_validos": 195567,
+    "coinciden": 843452,
+    "no_coinciden": 1,
+    "porcentaje_coincidencia": 100.0,
+    "cobertura_porcentaje": 81.18,
+    "tags_distintos_evaluados": 77021,
+    "por_rank": {
+      "1": {
+        "coinciden": 267917,
+        "no_coinciden": 1
+      },
+      "2": {
+        "coinciden": 87128,
+        "no_coinciden": 0
+      },
+      "3": {
+        "coinciden": 76315,
+        "no_coinciden": 0
+      },
+      "4": {
+        "coinciden": 69937,
+        "no_coinciden": 0
+      },
+      "5": {
+        "coinciden": 63478,
+        "no_coinciden": 0
+      },
+      "6": {
+        "coinciden": 59484,
+        "no_coinciden": 0
+      },
+      "7": {
+        "coinciden": 56244,
+        "no_coinciden": 0
+      },
+      "8": {
+        "coinciden": 54340,
+        "no_coinciden": 0
+      },
+      "9": {
+        "coinciden": 54159,
+        "no_coinciden": 0
+      },
+      "10": {
+        "coinciden": 54450,
+        "no_coinciden": 0
+      }
+    },
+    "ejemplos_discrepancias": [
+      {
+        "linea": 583823,
+        "rank": 1,
+        "posicion": 6
+      }
+    ]
+  },
+  "trofeos": {
+    "pares_evaluados": 533513,
+    "solo_antes": 438336,
+    "solo_despues": 1722,
+    "ambas": 19728,
+    "ninguna": 73727,
+    "porcentaje_antes_exclusivo": 82.16,
+    "porcentaje_despues_exclusivo": 0.32,
+    "ejemplos": [
+      {
+        "lineas": [
+          3,
+          4
+        ],
+        "trofeos_anterior": 1080,
+        "trofeos_siguiente": 1088,
+        "cambio_anterior": 8,
+        "cambio_siguiente": -2,
+        "diferencia": 8,
+        "resultado": "solo_antes"
+      },
+      {
+        "lineas": [
+          4,
+          5
+        ],
+        "trofeos_anterior": 1082,
+        "trofeos_siguiente": 1080,
+        "cambio_anterior": -2,
+        "cambio_siguiente": 8,
+        "diferencia": -2,
+        "resultado": "solo_antes"
+      },
+      {
+        "lineas": [
+          8,
+          9
+        ],
+        "trofeos_anterior": 1112,
+        "trofeos_siguiente": 1122,
+        "cambio_anterior": 10,
+        "cambio_siguiente": -3,
+        "diferencia": 10,
+        "resultado": "solo_antes"
+      },
+      {
+        "lineas": [
+          9,
+          10
+        ],
+        "trofeos_anterior": 1116,
+        "trofeos_siguiente": 1112,
+        "cambio_anterior": -4,
+        "cambio_siguiente": 10,
+        "diferencia": -4,
+        "resultado": "solo_antes"
+      },
+      {
+        "lineas": [
+          10,
+          11
+        ],
+        "trofeos_anterior": 1123,
+        "trofeos_siguiente": 1116,
+        "cambio_anterior": -7,
+        "cambio_siguiente": -4,
+        "diferencia": -7,
+        "resultado": "solo_antes"
+      },
+      {
+        "lineas": [
+          12,
+          13
+        ],
+        "trofeos_anterior": 850,
+        "trofeos_siguiente": 851,
+        "cambio_anterior": 1,
+        "cambio_siguiente": 8,
+        "diferencia": 1,
+        "resultado": "solo_antes"
+      },
+      {
+        "lineas": [
+          13,
+          14
+        ],
+        "trofeos_anterior": 840,
+        "trofeos_siguiente": 850,
+        "cambio_anterior": 10,
+        "cambio_siguiente": 1,
+        "diferencia": 10,
+        "resultado": "solo_antes"
+      },
+      {
+        "lineas": [
+          14,
+          15
+        ],
+        "trofeos_anterior": 839,
+        "trofeos_siguiente": 840,
+        "cambio_anterior": 1,
+        "cambio_siguiente": 10,
+        "diferencia": 1,
+        "resultado": "solo_antes"
+      }
+    ]
+  },
+  "descartes": {
+    "ventanas_duplicadas": 0,
+    "ventanas_ambiguas": 180205,
+    "sin_tag_fijo": 0,
+    "pares_descartados_fecha": 102410,
+    "pares_descartados_brawler": 85305,
+    "pares_descartados_datos": 40193
+  }
+}

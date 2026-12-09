@@ -1,0 +1,282 @@
+{
+    "dataset": "brawl_stars_solo_showdown.jsonl",
+    "muestra": false,
+    "bytes_original": 1598041502,
+    "configuracion": {
+        "spark": "4.3.0",
+        "python": "3.14.6",
+        "sistema": "Linux-7.0.0-44-generic-x86_64-desconocido-with-glibc2.43",
+        "nucleos_logicos": 8,
+        "master": "local[4]",
+        "memoria": "4g",
+        "particiones": 32,
+        "zona_horaria": "UTC",
+        "sistema_archivos": "file:///"
+    },
+    "calidad": {
+        "lineas_totales": 1078262,
+        "lineas_vacias": 0,
+        "validos": 1018864,
+        "rechazados": 59398,
+        "sin_cambio_historial": 74373,
+        "tiempo_ingesta_y_validacion_s": 28.034,
+        "porcentaje_validos": 94.4913
+    },
+    "motivos_rechazo": [
+        {
+            "motivo": "modo_evento_inconsistente",
+            "count": 46230
+        },
+        {
+            "motivo": "cantidad_jugadores_invalida",
+            "count": 39240
+        },
+        {
+            "motivo": "rank_invalido",
+            "count": 10920
+        },
+        {
+            "motivo": "evento_invalido",
+            "count": 9895
+        },
+        {
+            "motivo": "trofeos_invalidos",
+            "count": 9064
+        },
+        {
+            "motivo": "poder_invalido",
+            "count": 9063
+        },
+        {
+            "motivo": "brawler_incompleto",
+            "count": 5
+        },
+        {
+            "motivo": "tags_repetidos",
+            "count": 2
+        }
+    ],
+    "duplicados": {
+        "partidas_identificadas": 1012131,
+        "grupos_con_duplicados": 6433,
+        "copias_adicionales_totales": 6733,
+        "grupos_conflictivos": 0,
+        "registros_conflictivos": 0,
+        "duplicados_eliminados_consistentes": 6733
+    },
+    "tablas": {
+        "partidas": 1012131,
+        "participaciones": 10121310,
+        "brawlers": 109,
+        "mapas": 38
+    },
+    "integridad": {
+        "partidas_id_repetido": 0,
+        "partidas_inconsistentes": 0,
+        "participaciones_sin_partida": 0,
+        "partidas_sin_participaciones": 0,
+        "participaciones_sin_brawler": 0,
+        "partidas_sin_mapa": 0,
+        "participaciones_sin_mapa": 0,
+        "brawlers_id_repetido": 0,
+        "mapas_id_repetido": 0
+    },
+    "perfil_partidas": {
+        "fecha_minima_utc": "2022-03-07 01:46:47",
+        "fecha_maxima_utc": "2026-12-03 11:02:40"
+    },
+    "perfil_jugadores": {
+        "jugadores_unicos": 2866347,
+        "trofeos_min": 0,
+        "trofeos_max": 12428,
+        "trofeos_promedio": 1116.7957903670572,
+        "cuartiles_trofeos": [
+            581,
+            1030,
+            1607
+        ],
+        "poder_min": 1,
+        "poder_max": 11
+    },
+    "tiempo_etl_y_escritura_s": 65.659,
+    "tiempo_escritura_s": 28.845,
+    "almacenamiento": [
+        {
+            "archivo": "JSONL original",
+            "bytes": 1598041502
+        },
+        {
+            "archivo": "partidas.parquet",
+            "bytes": 84219915
+        },
+        {
+            "archivo": "participaciones.parquet",
+            "bytes": 801267784
+        },
+        {
+            "archivo": "brawlers.parquet",
+            "bytes": 2021
+        },
+        {
+            "archivo": "mapas.parquet",
+            "bytes": 4513
+        },
+        {
+            "archivo": "partidas JSONL comparable",
+            "bytes": 394686890
+        }
+    ],
+    "comparacion_formatos": {
+        "filas": 1012131,
+        "jsonl_bytes": 394686890,
+        "parquet_bytes": 84219915,
+        "reduccion_porcentaje": 78.662
+    },
+    "validaciones_previas": {
+        "5": {
+            "orden": {
+                "evaluados": 843453,
+                "no_evaluados_validos": 195567,
+                "coinciden": 843452,
+                "no_coinciden": 1,
+                "porcentaje_coincidencia": 100.0,
+                "cobertura_porcentaje": 81.18,
+                "tags_distintos_evaluados": 77021,
+                "por_rank": {
+                    "1": {
+                        "coinciden": 267917,
+                        "no_coinciden": 1
+                    },
+                    "2": {
+                        "coinciden": 87128,
+                        "no_coinciden": 0
+                    },
+                    "3": {
+                        "coinciden": 76315,
+                        "no_coinciden": 0
+                    },
+                    "4": {
+                        "coinciden": 69937,
+                        "no_coinciden": 0
+                    },
+                    "5": {
+                        "coinciden": 63478,
+                        "no_coinciden": 0
+                    },
+                    "6": {
+                        "coinciden": 59484,
+                        "no_coinciden": 0
+                    },
+                    "7": {
+                        "coinciden": 56244,
+                        "no_coinciden": 0
+                    },
+                    "8": {
+                        "coinciden": 54340,
+                        "no_coinciden": 0
+                    },
+                    "9": {
+                        "coinciden": 54159,
+                        "no_coinciden": 0
+                    },
+                    "10": {
+                        "coinciden": 54450,
+                        "no_coinciden": 0
+                    }
+                },
+                "ejemplos_discrepancias": [
+                    {
+                        "linea": 583823,
+                        "rank": 1,
+                        "posicion": 6
+                    }
+                ]
+            },
+            "trofeos": {
+                "pares_evaluados": 514227,
+                "solo_antes": 426729,
+                "solo_despues": 1547,
+                "ambas": 19139,
+                "ninguna": 66812,
+                "porcentaje_antes_exclusivo": 82.98,
+                "porcentaje_despues_exclusivo": 0.3
+            }
+        },
+        "15": {
+            "orden": {
+                "evaluados": 843453,
+                "no_evaluados_validos": 195567,
+                "coinciden": 843452,
+                "no_coinciden": 1,
+                "porcentaje_coincidencia": 100.0,
+                "cobertura_porcentaje": 81.18,
+                "tags_distintos_evaluados": 77021,
+                "por_rank": {
+                    "1": {
+                        "coinciden": 267917,
+                        "no_coinciden": 1
+                    },
+                    "2": {
+                        "coinciden": 87128,
+                        "no_coinciden": 0
+                    },
+                    "3": {
+                        "coinciden": 76315,
+                        "no_coinciden": 0
+                    },
+                    "4": {
+                        "coinciden": 69937,
+                        "no_coinciden": 0
+                    },
+                    "5": {
+                        "coinciden": 63478,
+                        "no_coinciden": 0
+                    },
+                    "6": {
+                        "coinciden": 59484,
+                        "no_coinciden": 0
+                    },
+                    "7": {
+                        "coinciden": 56244,
+                        "no_coinciden": 0
+                    },
+                    "8": {
+                        "coinciden": 54340,
+                        "no_coinciden": 0
+                    },
+                    "9": {
+                        "coinciden": 54159,
+                        "no_coinciden": 0
+                    },
+                    "10": {
+                        "coinciden": 54450,
+                        "no_coinciden": 0
+                    }
+                },
+                "ejemplos_discrepancias": [
+                    {
+                        "linea": 583823,
+                        "rank": 1,
+                        "posicion": 6
+                    }
+                ]
+            },
+            "trofeos": {
+                "pares_evaluados": 533513,
+                "solo_antes": 438336,
+                "solo_despues": 1722,
+                "ambas": 19728,
+                "ninguna": 73727,
+                "porcentaje_antes_exclusivo": 82.16,
+                "porcentaje_despues_exclusivo": 0.32
+            }
+        }
+    },
+    "supuestos": [
+        "rank inferido a partir del orden del arreglo",
+        "trophies es el valor registrado; evidencia de valor previo para propietarios inferidos, no todos los oponentes",
+        "trophyChange no asignado a los participantes",
+        "grupos con copias contradictorias excluidos",
+        "player_id es un hash estable, no anonimato garantizado"
+    ]
+}

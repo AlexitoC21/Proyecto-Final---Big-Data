@@ -1,0 +1,208 @@
+{
+    "partidas": {
+        "type": "struct",
+        "fields": [
+            {
+                "name": "map_id",
+                "type": "string",
+                "nullable": true,
+                "metadata": {}
+            },
+            {
+                "name": "battle_id",
+                "type": "string",
+                "nullable": true,
+                "metadata": {}
+            },
+            {
+                "name": "battle_time",
+                "type": "timestamp",
+                "nullable": true,
+                "metadata": {}
+            },
+            {
+                "name": "event_id",
+                "type": "long",
+                "nullable": true,
+                "metadata": {}
+            },
+            {
+                "name": "mode",
+                "type": "string",
+                "nullable": true,
+                "metadata": {}
+            },
+            {
+                "name": "battle_type",
+                "type": "string",
+                "nullable": true,
+                "metadata": {}
+            },
+            {
+                "name": "player_count",
+                "type": "integer",
+                "nullable": true,
+                "metadata": {}
+            },
+            {
+                "name": "total_trophies",
+                "type": "long",
+                "nullable": true,
+                "metadata": {}
+            },
+            {
+                "name": "total_power",
+                "type": "long",
+                "nullable": true,
+                "metadata": {}
+            },
+            {
+                "name": "avg_trophies",
+                "type": "double",
+                "nullable": true,
+                "metadata": {}
+            },
+            {
+                "name": "avg_power",
+                "type": "double",
+                "nullable": true,
+                "metadata": {}
+            },
+            {
+                "name": "map_name",
+                "type": "string",
+                "nullable": true,
+                "metadata": {}
+            }
+        ]
+    },
+    "participaciones": {
+        "type": "struct",
+        "fields": [
+            {
+                "name": "battle_id",
+                "type": "string",
+                "nullable": true,
+                "metadata": {}
+            },
+            {
+                "name": "battle_time",
+                "type": "timestamp",
+                "nullable": true,
+                "metadata": {}
+            },
+            {
+                "name": "event_id",
+                "type": "long",
+                "nullable": true,
+                "metadata": {}
+            },
+            {
+                "name": "map_id",
+                "type": "string",
+                "nullable": true,
+                "metadata": {}
+            },
+            {
+                "name": "map_name",
+                "type": "string",
+                "nullable": true,
+                "metadata": {}
+            },
+            {
+                "name": "battle_type",
+                "type": "string",
+                "nullable": true,
+                "metadata": {}
+            },
+            {
+                "name": "player_id",
+                "type": "string",
+                "nullable": true,
+                "metadata": {}
+            },
+            {
+                "name": "brawler_id",
+                "type": "long",
+                "nullable": true,
+                "metadata": {}
+            },
+            {
+                "name": "brawler_name",
+                "type": "string",
+                "nullable": true,
+                "metadata": {}
+            },
+            {
+                "name": "power",
+                "type": "integer",
+                "nullable": true,
+                "metadata": {}
+            },
+            {
+                "name": "trophies",
+                "type": "integer",
+                "nullable": true,
+                "metadata": {}
+            },
+            {
+                "name": "rank",
+                "type": "integer",
+                "nullable": true,
+                "metadata": {}
+            },
+            {
+                "name": "is_winner",
+                "type": "boolean",
+                "nullable": true,
+                "metadata": {}
+            },
+            {
+                "name": "is_top4",
+                "type": "boolean",
+                "nullable": true,
+                "metadata": {}
+            }
+        ]
+    },
+    "brawlers": {
+        "type": "struct",
+        "fields": [
+            {
+                "name": "brawler_id",
+                "type": "long",
+                "nullable": true,
+                "metadata": {}
+            },
+            {
+                "name": "brawler_name",
+                "type": "string",
+                "nullable": true,
+                "metadata": {}
+            }
+        ]
+    },
+    "mapas": {
+        "type": "struct",
+        "fields": [
+            {
+                "name": "map_id",
+                "type": "string",
+                "nullable": true,
+                "metadata": {}
+            },
+            {
+                "name": "map_name",
+                "type": "string",
+                "nullable": true,
+                "metadata": {}
+            },
+            {
+                "name": "mode",
+                "type": "string",
+                "nullable": true,
+                "metadata": {}
+            }
+        ]
+    }
+}

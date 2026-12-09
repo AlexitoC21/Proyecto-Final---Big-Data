@@ -1,0 +1,36 @@
+BRAWL_RESULTADO={"tiempos": [2.78602460699949, 2.281549385999824, 2.2611173469995265], "firma": "7c2a4abbfe116adad55faacc5ef4828e55c67ca8478a73fc304ff39117d402ee", "filas": 1012131}
+
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/07 00:29:30 WARN Utils: Your hostname, alejandro-esponda-ThinkBook-15-G2-ITL, resolves to a loopback address: 127.0.1.1; using 192.168.0.17 instead (on interface wlp0s20f3)
+26/12/07 00:29:30 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+/home/alejandro-esponda/anaconda3/lib/python3.14/site-packages/pyspark/testing/utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+26/12/07 00:29:37 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+
+[Stage 0:>                                                          (0 + 4) / 4]
+
+                                                                                
+
+[Stage 8:>                                                          (0 + 4) / 4]
+
+[Stage 8:==============>                                            (1 + 3) / 4]
+
+[Stage 8:=============================>                             (2 + 2) / 4]
+
+                                                                                
+
+[Stage 16:>                                                         (0 + 4) / 4]
+
+[Stage 16:=============================>                            (2 + 2) / 4]
+
+                                                                                
+
+[Stage 24:>                                                         (0 + 4) / 4]
+
+[Stage 24:==============>                                           (1 + 3) / 4]
+
+                                                                                

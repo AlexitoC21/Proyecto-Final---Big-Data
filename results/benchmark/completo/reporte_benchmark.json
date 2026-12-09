@@ -1,0 +1,87 @@
+{
+    "configuracion": {
+        "spark": "4.3.0",
+        "python": "3.14.6",
+        "sistema": "Linux-7.0.0-44-generic-x86_64-desconocido-with-glibc2.43",
+        "nucleos_logicos": 8,
+        "master": "local[4]",
+        "memoria": "4g",
+        "particiones": 32,
+        "zona_horaria": "UTC",
+        "sistema_archivos": "file:///"
+    },
+    "repeticiones": 3,
+    "formatos": [
+        {
+            "prueba": "formatos",
+            "formato": "jsonl",
+            "nucleos": 4,
+            "mediana_s": 2.281549385999824,
+            "minimo_s": 2.2611173469995265,
+            "maximo_s": 2.78602460699949,
+            "filas": 1012131
+        },
+        {
+            "prueba": "formatos",
+            "formato": "parquet",
+            "nucleos": 4,
+            "mediana_s": 0.848507260999213,
+            "minimo_s": 0.7302002890000949,
+            "maximo_s": 1.116451545000018,
+            "filas": 1012131
+        }
+    ],
+    "nucleos": [
+        {
+            "prueba": "nucleos",
+            "formato": "parquet",
+            "nucleos": 1,
+            "mediana_s": 3.948091287000352,
+            "minimo_s": 3.613639940000212,
+            "maximo_s": 4.296305232999657,
+            "filas": 10121310,
+            "speedup": 1.0,
+            "eficiencia_porcentaje": 100.0
+        },
+        {
+            "prueba": "nucleos",
+            "formato": "parquet",
+            "nucleos": 2,
+            "mediana_s": 2.6072009150002486,
+            "minimo_s": 2.2767375729999912,
+            "maximo_s": 3.2055559800000992,
+            "filas": 10121310,
+            "speedup": 1.514302662401442,
+            "eficiencia_porcentaje": 75.7151331200721
+        },
+        {
+            "prueba": "nucleos",
+            "formato": "parquet",
+            "nucleos": 4,
+            "mediana_s": 2.139917278000212,
+            "minimo_s": 1.786840215000666,
+            "maximo_s": 2.3699570539993147,
+            "filas": 10121310,
+            "speedup": 1.8449737882811568,
+            "eficiencia_porcentaje": 46.12434470702892
+        },
+        {
+            "prueba": "nucleos",
+            "formato": "parquet",
+            "nucleos": 8,
+            "mediana_s": 1.9967909420001888,
+            "minimo_s": 1.674510891999489,
+            "maximo_s": 4.274843352999596,
+            "filas": 10121310,
+            "speedup": 1.9772181473567496,
+            "eficiencia_porcentaje": 24.71522684195937
+        }
+    ],
+    "almacenamiento_equivalente": {
+        "filas": 1012131,
+        "jsonl_bytes": 394686890,
+        "parquet_bytes": 84219915,
+        "reduccion_porcentaje": 78.662
+    },
+    "metodologia": "lectura y agregacion; calentamiento previo; procesos independientes; cache de SO no controlada"
+}
