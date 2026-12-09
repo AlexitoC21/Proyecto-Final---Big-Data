@@ -1,0 +1,10 @@
+pyspark==4.0.1
+jupyter
+ipykernel
+pandas
+numpy
+matplotlib
+seaborn
+pyarrow
+streamlit
+plotly
