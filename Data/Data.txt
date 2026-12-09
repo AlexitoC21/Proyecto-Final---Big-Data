@@ -1,0 +1,4 @@
+Link al dataset:
+https://drive.google.com/drive/u/0/folders/1awCXiQv8kvHFskfdI_jrpD7oQKYWzYV_
+
+Este link tiene tanto el dataset crudo como el procesado.
