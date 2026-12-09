@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.StandardScalerModel","timestamp":1796673004798,"sparkVersion":"4.3.0","uid":"StandardScaler_ea7633d8715a","paramMap":{"inputCol":"raw_lr_sin","outputCol":"feat_lr_sin","withMean":true,"withStd":true},"defaultParamMap":{"outputCol":"StandardScaler_ea7633d8715a__output","withMean":false,"withStd":true}}

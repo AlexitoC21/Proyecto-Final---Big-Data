@@ -1,0 +1,6 @@
+grupo_diferencia_poder,participaciones,pct_total,delta_power_prom,delta_trofeos_prom,top4_rate,win_rate
+1_Desventaja_fuerte (<=-2),326417,3.23,-3.21,-332.0,0.2886,0.0404
+2_Desventaja_leve (-2 a -0.5),1229974,12.15,-1.06,-104.7,0.3232,0.0398
+3_Sala_equilibrada (-0.5 a +0.5),6840756,67.59,0.09,9.0,0.4032,0.1015
+4_Ventaja_leve (+0.5 a +2),1663747,16.44,0.97,98.0,0.459,0.144
+5_Ventaja_fuerte (>=+2),60416,0.60,2.52,213.2,0.5819,0.2636

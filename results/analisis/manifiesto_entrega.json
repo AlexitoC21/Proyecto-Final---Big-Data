@@ -1,0 +1,86 @@
+{
+  "dataset": {
+    "battle_type": "ranked",
+    "total_partidas": 1012131,
+    "total_participaciones": 10121310,
+    "tasa_base_top4": 0.4,
+    "tasa_base_win": 0.1,
+    "corte_cronologico_utc": "2026-12-02 23:55:34",
+    "partidas_train": 809740,
+    "partidas_test": 202391
+  },
+  "mejor_modelo": {
+    "nombre": "Random Forest (Con Trofeos)",
+    "roc_auc": 0.60509,
+    "pr_auc": 0.50227,
+    "log_loss": 0.65579,
+    "brier_score": 0.23181,
+    "top4_hit_rate_sala": 0.48927
+  },
+  "archivos_csv_png": [
+    {
+      "archivo": "estadisticas_poder.csv",
+      "tamano_kb": 0.71
+    },
+    {
+      "archivo": "estadisticas_brackets_trofeos.csv",
+      "tamano_kb": 0.41
+    },
+    {
+      "archivo": "estadisticas_ventaja_sala.csv",
+      "tamano_kb": 0.42
+    },
+    {
+      "archivo": "evolucion_mensual_ranked.csv",
+      "tamano_kb": 0.69
+    },
+    {
+      "archivo": "estadisticas_brawlers.csv",
+      "tamano_kb": 7.25
+    },
+    {
+      "archivo": "estadisticas_mapas.csv",
+      "tamano_kb": 4.56
+    },
+    {
+      "archivo": "rendimiento_brawler_mapa.csv",
+      "tamano_kb": 418.87
+    },
+    {
+      "archivo": "enfrentamientos_brawlers.csv",
+      "tamano_kb": 267.23
+    },
+    {
+      "archivo": "coeficientes_regresion_logistica.csv",
+      "tamano_kb": 1.46
+    },
+    {
+      "archivo": "importancias_random_forest.csv",
+      "tamano_kb": 1.19
+    },
+    {
+      "archivo": "comparacion_modelos.csv",
+      "tamano_kb": 0.59
+    },
+    {
+      "archivo": "ablacion_trofeos.csv",
+      "tamano_kb": 0.2
+    },
+    {
+      "archivo": "calibracion_modelos.csv",
+      "tamano_kb": 1.65
+    },
+    {
+      "archivo": "competitividad_poder_sala.png",
+      "tamano_kb": 69.1
+    },
+    {
+      "archivo": "analisis_brawlers_mapas.png",
+      "tamano_kb": 91.76
+    },
+    {
+      "archivo": "evaluacion_modelos.png",
+      "tamano_kb": 153.27
+    }
+  ]
+}

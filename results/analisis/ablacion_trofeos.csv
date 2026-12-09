@@ -1,0 +1,3 @@
+algoritmo,delta_roc_auc,delta_pr_auc,delta_log_loss,delta_brier,delta_top4_hit_rate
+Regresión Logística,0.00713,0.00653,-0.00183,-0.00087,0.00173
+Random Forest,0.00797,0.00803,-0.00206,-0.001,0.00531
