@@ -85,7 +85,7 @@ El proyecto procesa **1,012,131 partidas competitivas** (**10,121,310 participac
 ### 1. Descargar y descomprimir el dataset en `data/`
 Debido al tamaño de los archivos de partidas, el dataset completo no se aloja directamente en GitHub. Su ubicación está registrada en [`data/data.txt`](data/data.txt) y disponible en el siguiente enlace de Google Drive:
 
-- **Enlace al dataset (crudo y procesado):** [Google Drive — Dataset Brawl Stars](https://drive.google.com/drive/u/0/folders/1awCXiQv8kvHFskfdI_jrpD7oQKYWzYV_)
+- **Enlace al dataset (crudo y procesado):** [Google Drive — Dataset Brawl Stars](https://drive.google.com/drive/folders/1qBbAOz8dHvTHrrOqpHPnzqvjboj7FEPi?usp=sharing)
 
 El enlace contiene **tanto el dataset crudo (`raw`) como el dataset ya procesado**:
 
